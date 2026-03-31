@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Olá, eu sou o Vitor Kikkawa 👨‍💻</h1>
-  <p><strong>Desenvolvedor Backend Python | Entusiasta de IA | Ex-Industrial Specialist (Japan)</strong></p>
+  <p><strong>Desenvolvedor Backend Python | Entusiasta de IA </strong></p>
 </div>
 
 <div align="center">
